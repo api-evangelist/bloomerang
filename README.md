@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Bloomerang is a cloud-based donor management and fundraising CRM built for small and mid-size nonprofits, covering constituent records, donations and pledges, communications, and reporting. Bloomerang acquired fellow nonprofit platform Kindful in January 2021, but Kindful continues to run its own separate API and product line; this entry documents Bloomerang's own REST API v2 (base https://api.bloomerang.co/v2), authenticated with a private API key or OAuth 2.0, for managing constituents, transactions, interactions, and related donor data.
+Bloomerang provides a cloud‑based donor management and fundraising CRM designed for small and mid‑size nonprofit organizations. The platform helps nonprofits track constituent records, manage donations and pledges, engage supporters through communications, and generate detailed reporting and analytics. Bloomerang’s suite includes tools for volunteer coordination, event management, and AI‑driven insights to improve donor retention. The company acquired Kindful in 2021, but continues to operate its own REST API v2 (base https://api.bloomerang.co/v2) for programmatic access to constituent, transaction, interaction, and related donor data, secured via API keys or OAuth 2.0.
 
 **Areas:** Non-Profit · Donor Management · CRM · Fundraising · Fundraising Software
 
@@ -72,17 +72,32 @@ Bloomerang is a cloud-based donor management and fundraising CRM built for small
 
 Everything profiled for Bloomerang is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bloomerang/](https://apis.io/providers/bloomerang/)** — or go straight to one of the APIs or properties below.
 
-### APIs (9)
+### APIs (24)
 
 - [Bloomerang Constituents API](https://apis.io/apis/bloomerang/bloomerang-constituents-api/) — Individuals, households, and organizations tracked as donors and contacts.
 - [Bloomerang Custom Fields API](https://apis.io/apis/bloomerang/bloomerang-custom-fields-api/) — Account-specific custom field definitions by object type.
 - [Bloomerang Households API](https://apis.io/apis/bloomerang/bloomerang-households-api/) — Family-unit grouping of individual constituents.
 - [Bloomerang Interactions API](https://apis.io/apis/bloomerang/bloomerang-interactions-api/) — Logged touches between the organization and a constituent.
 - [Bloomerang Notes API](https://apis.io/apis/bloomerang/bloomerang-notes-api/) — Freeform notes attached to a constituent record.
-- [Bloomerang Reference Data API](https://apis.io/apis/bloomerang/bloomerang-reference-data-api/) — Users, funds, campaigns, and appeals used as designations and attribution.
 - [Bloomerang Relationships API](https://apis.io/apis/bloomerang/bloomerang-relationships-api/) — Relationships between two constituents.
 - [Bloomerang Transactions API](https://apis.io/apis/bloomerang/bloomerang-transactions-api/) — Donations, pledges, pledge payments, and recurring donation designations.
-- [Bloomerang Webhooks API](https://apis.io/apis/bloomerang/bloomerang-webhooks-api/) — Webhook subscriptions for event notifications.
+- [Bloomerang Addresses API](https://apis.io/apis/bloomerang/bloomerang-addresses-api/) — The Addresses API from Bloomerang — 3 operation(s) for addresses.
+- [Bloomerang Appeals API](https://apis.io/apis/bloomerang/bloomerang-appeals-api/) — The Appeals API from Bloomerang — 3 operation(s) for appeals.
+- [Bloomerang Campaigns API](https://apis.io/apis/bloomerang/bloomerang-campaigns-api/) — The Campaigns API from Bloomerang — 4 operation(s) for campaigns.
+- [Bloomerang Email Addresses API](https://apis.io/apis/bloomerang/bloomerang-email-addresses-api/) — The Email Addresses API from Bloomerang — 3 operation(s) for email addresses.
+- [Bloomerang Email Interests API](https://apis.io/apis/bloomerang/bloomerang-email-interests-api/) — The Email Interests API from Bloomerang — 2 operation(s) for email interests.
+- [Bloomerang Funds API](https://apis.io/apis/bloomerang/bloomerang-funds-api/) — The Funds API from Bloomerang — 3 operation(s) for funds.
+- [Bloomerang Groups API](https://apis.io/apis/bloomerang/bloomerang-groups-api/) — The Groups API from Bloomerang — 1 operation(s) for groups.
+- [Bloomerang Phones API](https://apis.io/apis/bloomerang/bloomerang-phones-api/) — The Phones API from Bloomerang — 3 operation(s) for phones.
+- [Bloomerang Pledges API](https://apis.io/apis/bloomerang/bloomerang-pledges-api/) — The Pledges API from Bloomerang — 5 operation(s) for pledges.
+- [Bloomerang Processors API](https://apis.io/apis/bloomerang/bloomerang-processors-api/) — The Processors API from Bloomerang — 2 operation(s) for processors.
+- [Bloomerang Refunds API](https://apis.io/apis/bloomerang/bloomerang-refunds-api/) — The Refunds API from Bloomerang — 3 operation(s) for refunds.
+- [Bloomerang Relationship Roles API](https://apis.io/apis/bloomerang/bloomerang-relationship-roles-api/) — The Relationship Roles API from Bloomerang — 2 operation(s) for relationship roles.
+- [Bloomerang Soft Credits API](https://apis.io/apis/bloomerang/bloomerang-soft-credits-api/) — The Soft Credits API from Bloomerang — 3 operation(s) for soft credits.
+- [Bloomerang Tasks API](https://apis.io/apis/bloomerang/bloomerang-tasks-api/) — The Tasks API from Bloomerang — 4 operation(s) for tasks.
+- [Bloomerang Tributes API](https://apis.io/apis/bloomerang/bloomerang-tributes-api/) — The Tributes API from Bloomerang — 4 operation(s) for tributes.
+- [Bloomerang Users API](https://apis.io/apis/bloomerang/bloomerang-users-api/) — The Users API from Bloomerang — 5 operation(s) for users.
+- [Bloomerang Wallet Items API](https://apis.io/apis/bloomerang/bloomerang-wallet-items-api/) — The Wallet Items API from Bloomerang — 3 operation(s) for wallet items.
 
 ### Published properties
 
@@ -108,6 +123,41 @@ Postman and Open Collection request collections.
 - [Bloomerang REST API v2 Constituents Relationships API](https://apis.io/collections/bloomerang/open-bloomerang-relationships-api/)
 - [Bloomerang REST API v2 Constituents Transactions API](https://apis.io/collections/bloomerang/open-bloomerang-transactions-api/)
 - [Bloomerang REST API v2 Constituents Webhooks API](https://apis.io/collections/bloomerang/open-bloomerang-webhooks-api/)
+
+#### Overlays (24)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Bloomerang Addresses Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-addresses-api-phrasing-overlay/)
+- [Bloomerang Appeals Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-appeals-api-phrasing-overlay/)
+- [Bloomerang Campaigns Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-campaigns-api-phrasing-overlay/)
+- [Bloomerang Constituents Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-constituents-api-phrasing-overlay/)
+- [Bloomerang Custom Fields Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-custom-fields-api-phrasing-overlay/)
+- [Bloomerang Email Addresses Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-email-addresses-api-phrasing-overlay/)
+- [Bloomerang Email Interests Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-email-interests-api-phrasing-overlay/)
+- [Bloomerang Funds Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-funds-api-phrasing-overlay/)
+- [Bloomerang Groups Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-groups-api-phrasing-overlay/)
+- [Bloomerang Households Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-households-api-phrasing-overlay/)
+- [Bloomerang Interactions Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-interactions-api-phrasing-overlay/)
+- [Bloomerang Notes Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-notes-api-phrasing-overlay/)
+- [Bloomerang Phones Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-phones-api-phrasing-overlay/)
+- [Bloomerang Pledges Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-pledges-api-phrasing-overlay/)
+- [Bloomerang Processors Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-processors-api-phrasing-overlay/)
+- [Bloomerang Refunds Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-refunds-api-phrasing-overlay/)
+- [Bloomerang Relationship Roles Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-relationship-roles-api-phrasing-overlay/)
+- [Bloomerang Relationships Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-relationships-api-phrasing-overlay/)
+- [Bloomerang Soft Credits Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-soft-credits-api-phrasing-overlay/)
+- [Bloomerang Tasks Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-tasks-api-phrasing-overlay/)
+- [Bloomerang Transactions Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-transactions-api-phrasing-overlay/)
+- [Bloomerang Tributes Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-tributes-api-phrasing-overlay/)
+- [Bloomerang Users Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-users-api-phrasing-overlay/)
+- [Bloomerang Wallet Items Api Phrasing Overlay](https://apis.io/overlays/bloomerang/bloomerang-wallet-items-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Bloomerang API Rules](https://apis.io/rules/bloomerang/bloomerang-rules/)
 
 #### Security (3)
 
@@ -147,29 +197,37 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://bloomerang.com)
 - [Documentation](https://bloomerang.com/api)
+- [Getting started](https://help.bloomerang.com/en/articles/13382230-text-fundraising-quick-start-guide)
+- [API reference](https://bloomerang.com/company/reference)
+- [Pricing](https://bloomerang.com/pricing)
+- [Sign up](https://bloomerang.com/givecon/register)
+- [Support](https://help.bloomerang.com/en/)
 - [Blog](https://bloomerang.com/blog)
+- [Compliance](https://trust.bloomerang.com/)
+- [Privacy policy](https://bloomerang.com/privacy-policy)
 - [GitHub](https://github.com/Bloomerang)
+- [Status](https://bloomerang.statuspage.io/)
 
 ## API Evangelist rating
 
-**Kin Score 29.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 31.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 50.6 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 73.2 |
+| Contract quality | 52.6 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 20.1** — agent-aware
+**Agent readiness 22.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
@@ -186,8 +244,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 26.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bloomerang/](https://apis.io/providers/bloomerang/).
 
